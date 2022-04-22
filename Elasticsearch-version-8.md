@@ -4,7 +4,7 @@
 ### ES v8 installation
 
 * for setup see: https://github.com/dice-group/embeddings.cc/issues/39
-* local instance: https://localhost:9208/
+* local instance: http://localhost:9208/
 
 ### Python packages for ES v8
 
