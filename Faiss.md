@@ -3,7 +3,7 @@
 
 ## Test
 
-Test with dbpedia_en_fr_15k_procrustes (30,000 embeddings):
+Test with dbpedia_en_fr_15k_procrustes (30,000 embeddings, 300 dimensions, in text file 189,7 MB):
 
 ```
 faiss_dense       36,0 MB  DenseFlatIndex
