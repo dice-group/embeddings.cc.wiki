@@ -1,3 +1,8 @@
+* https://github.com/facebookresearch/faiss
+* https://github.com/facebookresearch/DPR/blob/main/dpr/indexer/faiss_indexers.py
+
+## Test
+
 Test with dbpedia_en_fr_15k_procrustes (30,000 embeddings):
 
 ```
