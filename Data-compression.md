@@ -47,6 +47,11 @@ sys     3m46.268s
 #
 -rw-r--r-- 1 wilke user  42G Jan 28 00:04 dbpedia_wikidata_full.embeddings.txt.zst
 -rw-r--r-- 1 wilke user 1.2G Jan 28 00:04 dbpedia_wikidata_full.uris.txt.zst
+#
+Note: Before with bzip2 and high compression (was really slow)
+-rw-rw-r-- 1 wilke wilke  42G Jan 25 22:01 dbpedia_wikidata_full.embeddings.txt.bz2
+-rw-rw-r-- 1 wilke wilke 1,2G Jan 25 22:01 dbpedia_wikidata_full.uris.txt.bz2
+
 ```
 
 ## Test: zstd --fast
