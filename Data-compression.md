@@ -39,8 +39,13 @@ user    3m56.080s
 sys     0m14.077s
 #
 time zstd -z -10 dbpedia_wikidata_full.embeddings.txt
+dbpedia_wikidata_full.embeddings.txt : 39.22%   (   106 GiB =>   41.6 GiB, dbpedia_wikidata_full.embeddings.txt.zst)
+real    128m4.090s
+user    122m21.490s
+sys     3m46.268s
 ...
 #
+-rw-r--r-- 1 wilke user  42G Jan 28 00:04 dbpedia_wikidata_full.embeddings.txt.zst
 -rw-r--r-- 1 wilke user 1.2G Jan 28 00:04 dbpedia_wikidata_full.uris.txt.zst
 ```
 
