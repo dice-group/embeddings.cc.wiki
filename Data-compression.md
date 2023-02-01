@@ -26,9 +26,25 @@ ls -lah
    **69M** / real    **0m21.126s** / user    0m20.726s / sys     0m0.302s
 
 
+## Large files
 
+```
+-rw-r--r-- 1 wilke user 107G Jan 28 00:04 dbpedia_wikidata_full.embeddings.txt
+-rw-r--r-- 1 wilke user 8.8G Jan 28 00:04 dbpedia_wikidata_full.uris.txt
+#
+time zstd -z -10 dbpedia_wikidata_full.uris.txt
+dbpedia_wikidata_full.uris.txt : 13.48%   (  8.73 GiB =>   1.18 GiB, dbpedia_wikidata_full.uris.txt.zst) 
+real    3m55.641s
+user    3m56.080s
+sys     0m14.077s
+#
+time zstd -z -10 dbpedia_wikidata_full.embeddings.txt
+...
+#
+-rw-r--r-- 1 wilke user 1.2G Jan 28 00:04 dbpedia_wikidata_full.uris.txt.zst
+```
 
-## zstd fast
+## Test: zstd --fast
 
 - [Zstandard (zstd)](https://facebook.github.io/zstd/)
 - [manpage](https://manpages.ubuntu.com/manpages/focal/en/man1/zstd.1.html)
