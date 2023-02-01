@@ -10,12 +10,21 @@ ls -lah
 -rw-r--r-- 1 wilke user 1.4M Feb  1 11:03 dbpedia_en_fr_15k_procrustes.uris.txt
 ```
 
-* `time zstd -z -10 dbpedia_en_fr_15k_procrustes.embeddings.txt`  
+* `time zstd -z -10 dbpedia_en_fr_15k_procrustes.embeddings.txt` **good choice**  
   **71M** / real    **0m11.301s** / user    0m11.303s / sys     0m0.240s
+* `time zstd -z -14 dbpedia_en_fr_15k_procrustes.embeddings.txt`  
+  **71M** / real    **1m8.196s** / user    1m8.090s / sys     0m0.321s
 * `time zstd -z -19 dbpedia_en_fr_15k_procrustes.embeddings.txt`  
   **64M** / real    **2m39.700s** / user    2m39.398s / sys     0m0.400s  
-  time zstd -d -o test.tmp dbpedia_en_fr_15k_procrustes.embeddings.txt.zst  
+  `time zstd -d -o test.tmp dbpedia_en_fr_15k_procrustes.embeddings.txt.zst` _fast, overall irrelevant_  
   real    0m0.801s / user    0m0.373s / sys     0m0.428s
+* `time bzip2 -z -k -9 dbpedia_en_fr_15k_procrustes.embeddings.txt`  
+   **69M** / real    **0m21.442s** / user    0m21.075s / sys     0m0.280s  
+  `time bzip2 -dc dbpedia_en_fr_15k_procrustes.embeddings.txt.bz2 > test.tmp` _fast, overall irrelevant_  
+  real    0m11.573s / user    0m10.792s / sys     0m0.684s
+* `time bzip2 -z -k -5 dbpedia_en_fr_15k_procrustes.embeddings.txt`  
+   **69M** / real    **0m21.126s** / user    0m20.726s / sys     0m0.302s
+
 
 
 
